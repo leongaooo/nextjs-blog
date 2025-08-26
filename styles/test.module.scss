@@ -1,0 +1,7 @@
+.test {
+    font-size: 18px;
+    cursor: pointer;
+    &:hover {
+        color: green;
+    }
+}
